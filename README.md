@@ -11,7 +11,7 @@
 
 I build and deliver enterprise applications with C#, ASP.NET Core, Blazor, SQL Server and Microsoft Azure. I have 3+ years of experience, and my work has grown from hands-on development to owning product delivery, coordinating developers and QA, and working directly with clients.
 
-- 🔭 Leading end-to-end product delivery at **Advanze**
+- 🔭 Leading end-to-end product developemnt at **Advanze**
 - 🤖 Working with self-hosted LLMs, LLM APIs and AI-assisted workflow automation
 - ⚙️ Automating deployments with CI/CD pipelines and approval gates
 - 🤝 Reviewing code and mentoring teammates
